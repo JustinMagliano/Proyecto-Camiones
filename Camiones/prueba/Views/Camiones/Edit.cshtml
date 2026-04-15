@@ -1,0 +1,48 @@
+﻿@model prueba.Models.Camion
+
+@{
+    ViewData["Title"] = "Editar Camión";
+}
+
+<div class="container mt-4">
+    <h2 class="text-center text-dark">Editar Camión</h2>
+    <hr />
+
+    <div class="form-container">
+        <form asp-action="Edit" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Id" />
+
+            <label asp-for="Matricula" class="form-label">Matrícula</label>
+            <input asp-for="Matricula" class="form-control" />
+            <span asp-validation-for="Matricula" class="text-danger"></span>
+
+            <label asp-for="Modelo" class="form-label">Modelo</label>
+            <input asp-for="Modelo" class="form-control" />
+            <span asp-validation-for="Modelo" class="text-danger"></span>
+
+            <label asp-for="Foto" class="form-label">Foto</label>
+            <input type="file" name="imagen" class="form-control" accept="image/*" />
+            <input type="hidden" asp-for="Foto" />
+
+            @if (!string.IsNullOrEmpty(Model.Foto))
+            {
+                <div style="margin:5px;text-align:center">
+                    <div>Imagen Actual</div>
+                    <img src="@Model.Foto" class="truck-image" />
+                </div>
+            }
+
+            <div class="mt-3" style="margin:8px">
+                <input type="submit" value="Guardar" class="btn btn-primary"/>
+                <a asp-action="Index" class="btn btn-secondary">Volver</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

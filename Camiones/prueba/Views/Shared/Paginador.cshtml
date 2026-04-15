@@ -1,0 +1,15 @@
+﻿@model prueba.ViewModels.Paginador
+
+<nav aria-label="...">
+    <ul class="pagination justify-content-center">
+        <li class="page-item @(Model.paginaActual > 1 ? "" : "disabled")" >
+            <a class="page-link" asp-all-route-data="@Model.filtros" asp-route-pagina="@(Model.paginaActual-1)" tabindex="-1" aria-disabled="true" style="border: #003366 solid 1px ;background-color:#003366;color:#ffeb3b">Anterior</a>
+        </li>
+        <li class="page-item active" aria-current="page">
+            <a class="page-link" style="background-color:black;color:white;border-color:black">@Model.paginaActual </a>
+        </li>
+        <li class="page-item @(Model.paginaActual == Model.cantPaginas ? "disabled" : "") " >
+            <a class="page-link" style="background-color:#003366;border: #003366 solid 1px ;color:#ffeb3b" asp-all-route-data="@Model.filtros" asp-route-pagina="@(Model.paginaActual+1)">Siguiente</a>
+        </li>
+    </ul>
+</nav>

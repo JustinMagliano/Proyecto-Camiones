@@ -1,0 +1,60 @@
+﻿@model prueba.Models.StockCamion
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<div class="stocks-container">
+    <div class="form-container-stocks">
+        <h2 class="text-center text-dark">Editar Traslados</h2>
+        <hr />
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Id" />
+            <div class="form-group">
+                <label>Camion</label>
+                <select asp-for="CamionId" class="form-control" asp-items="ViewBag.CamionId"></select>
+                <span asp-validation-for="CamionId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Fecha" class="control-label"></label>
+                <input asp-for="Fecha" class="form-control" type="date" />
+                <span asp-validation-for="Fecha" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Conductor" class="control-label"></label>
+                <input asp-for="Conductor" class="form-control" />
+                <span asp-validation-for="Conductor" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Destino" class="control-label"></label>
+                <input asp-for="Destino" class="form-control" />
+                <span asp-validation-for="Destino" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Descripcion" class="control-label"></label>
+                <input asp-for="Descripcion" class="form-control" />
+                <span asp-validation-for="Descripcion" class="text-danger"></span>
+            </div>
+            <div class="form-group" style="margin:8px">
+                <input type="submit" value="Guardar" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Volver</a>
+            </div>
+        </form>
+    </div>
+    <div class="truck-container-edit">
+        @if (!string.IsNullOrEmpty(Model.camion.Foto))
+        {
+            <div class="truck-model">Camion Seleccionado</div>
+            <div class="truck-model"> @Model.camion.Modelo</div>
+            <div class="truck-matricula">Matricula: @Model.camion.Matricula</div>
+            <img src="@Model.camion.Foto" class="truck-image-edit" />
+        }
+    </div>
+</div>
+
+    
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

@@ -1,0 +1,24 @@
+﻿@model prueba.Models.Producto
+
+@{
+    ViewData["Title"] = "Delete";
+}
+
+<div class="form-container confirm-box">
+    <h2 class="text-center text-dark">Estas seguro de eliminar este producto?</h2>
+    <hr />
+
+    <div style="text-align:center;position:inherit">
+        <div class="product-name" style="margin:3px"> @Html.DisplayFor(model => model.Nombre)</div>
+        @if (!string.IsNullOrEmpty(Model.Foto))
+        {
+            <img src="@Model.Foto" class="details-image-product" />
+        }
+    </div>
+        
+        <form asp-action="Delete" style="margin:4px">
+            <input type="hidden" asp-for="Id" />
+            <input type="submit" value="Eliminar" class="btn btn-danger" />
+            <a asp-action="Index" class="btn btn-secondary">Volver</a>
+        </form>
+</div>

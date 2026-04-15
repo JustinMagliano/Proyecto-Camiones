@@ -1,0 +1,26 @@
+﻿@model prueba.Models.Camion
+
+@{
+    ViewData["Title"] = "Eliminar Camión";
+}
+
+<div class="form-container confirm-box">
+    <h2 class="text-center text-dark">¿Estas seguro de eliminar este Camión?</h2>
+    <hr />
+
+    <div style="text-align:center;position:inherit">
+        @if (!string.IsNullOrEmpty(Model.Foto))
+        {
+            <img src="@Model.Foto" class="truck-image" />
+        }
+        <div class="truck-model"> @Html.DisplayFor(model => model.Modelo)</div>
+        <div class="truck-matricula"> @Html.DisplayFor(model => model.Matricula)</div>
+    </div> 
+        
+        <form asp-action="Delete" style="margin:4px">
+            <input type="hidden" asp-for="Id" />
+            <input type="submit" value="Eliminar" class="btn btn-danger" />
+            <a asp-action="Index" class="btn btn-secondary">Volver</a>
+        </form>
+</div>
+

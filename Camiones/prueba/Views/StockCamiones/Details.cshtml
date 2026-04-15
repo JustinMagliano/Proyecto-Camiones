@@ -1,0 +1,43 @@
+﻿@model prueba.Models.StockCamion
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+
+<div class="form-container">
+    <h2 class="text-center text-dark">Detalle del Traslado</h2>
+    <hr/>
+    <div class="details-container">
+        <div class="details-text">
+            <div>
+                FECHA: @Html.DisplayFor(model => model.Fecha)
+            </div>
+            <div>
+                CONDUCTOR: @Html.DisplayFor(model => model.Conductor)
+            </div>
+            <div>
+                DESTINO: @Html.DisplayFor(model => model.Destino)
+            </div>
+            <div>
+                DESCRIPCIÓN: @Html.DisplayFor(model => model.Descripcion)
+            </div>
+            <div>
+                MODELO: @Html.DisplayFor(model => model.camion.Modelo)
+            </div>
+            <div class="truck-matricula">
+                MATRICULA: @Html.DisplayFor(model => model.camion.Matricula)
+            </div>
+        </div>
+        <div>
+            @if (!string.IsNullOrEmpty(Model.camion.Foto))
+            {
+                <img src="@Model.camion.Foto" class="truck-image" />
+            }
+        </div>
+    </div>
+    
+    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+</div>
+
+

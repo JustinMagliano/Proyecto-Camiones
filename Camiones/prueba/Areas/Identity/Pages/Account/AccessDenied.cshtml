@@ -1,0 +1,11 @@
+﻿@page
+@model AccessDeniedModel
+@{
+    ViewData["Title"] = "Access denied";
+}
+
+<header class="form-container" style="text-align:center">
+    <h1 class="text-danger"> Acceso Restringido</h1>
+    <p class="truck-matricula">No tienes permisos para acceder a este sitio.</p>
+    <a asp-controller="Productos" asp-action="Index" class="btn btn-primary mt-3">Volver al Inicio</a>
+</header>

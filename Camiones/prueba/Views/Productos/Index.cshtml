@@ -1,0 +1,73 @@
+﻿@model prueba.ViewModels.vmProductos
+
+@{
+    ViewData["Title"] = "Productos";
+}
+
+<div class="index-container mt-4">
+
+    <form asp-action="Index" method="get" class="d-flex align-items-center mb-4">
+        <input type="text" asp-for="busqNombre" class="form-control me-2 w-25" placeholder="Buscar producto..." />
+        <button type="submit" class="btn btn-primary">Filtrar</button>
+        <a asp-action="Create" class="ms-3">
+            <img src="~/img/agregar.png" alt="Agregar" class="icon-btn">
+        </a>
+    </form>
+
+    <form asp-action="ImportarExcel" enctype="multipart/form-data" class="mb-4">
+        <div class="d-flex">
+            <input type="file" name="arch" id="arch" class="form-control w-25 me-2" required />
+            <button type="submit" class="btn btn-secondary">Importar XLSX</button>
+        </div>
+    </form>
+
+    <div class="index-grid">
+        @if (Model.ListaProductos != null && Model.ListaProductos.Count > 0)
+        {
+            @foreach (var item in Model.ListaProductos.OrderBy(e => e.Nombre))
+            {
+                
+                <div class="index-card">
+                    <div class="options-btn position-relative">
+                        <img src="~/img/opcioness.png" alt="Opciones" class="icon-btn toggle-options" data-id="@item.Id" />
+                        <div class="options-menu d-none" id="options-@item.Id">
+                            <div>
+                                <a asp-action="Edit" asp-route-id="@item.Id"><img src="~/img/editar.png" alt="Editar" class="icon-btn"></a>
+                                <a asp-action="Details" asp-route-id="@item.Id"><img src="~/img/details.png" alt="Detalles" class="icon-btn"></a>
+                                <a asp-action="Delete" asp-route-id="@item.Id"><img src="~/img/eliminar.png" alt="Eliminar" class="icon-btn"></a>
+                            </div>
+                            <div>
+                                <a asp-action="Stock_Ingreso" asp-route-id="@item.Id"><img src="~/img/mas.png" alt="Agregar Stock" class="icon-btn"></a>
+                                <a asp-action="Stock_Egreso" asp-route-id="@item.Id"><img src="~/img/menos.png" alt="Reducir Stock" class="icon-btn"></a>
+                            </div>
+                        </div>
+                    </div>
+                    @if (!string.IsNullOrEmpty(@item.Foto))
+                    {
+                        <img src="@item.Foto" class="product-image" />
+                    }
+                    <div class="product-name">@Html.DisplayFor(modelItem => item.Nombre)</div>
+                    <div class="product-stock">
+                        @if (@item.movimientos != null && item.movimientos.Sum(e => e.Cantidad) > 0)
+                        {
+                            <strong class="text-success">@item.movimientos.Sum(e => e.Cantidad)</strong>
+                        }
+                        else
+                        {
+                            <strong class="text-danger">Sin Stock</strong>
+                        }
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <h4 class="text-dark" style="font:28px">No existen productos registrados...</h4>
+        }
+    </div>
+</div>
+<div class="paginador-container">
+    <partial name="Paginador" for="@Model.paginadorVM" />
+</div>
+
+

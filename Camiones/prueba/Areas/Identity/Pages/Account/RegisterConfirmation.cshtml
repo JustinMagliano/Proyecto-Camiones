@@ -1,0 +1,26 @@
+﻿@page
+@model RegisterConfirmationModel
+@{
+    ViewData["Title"] = "Register confirmation";
+}
+
+<div class="form-container" style="text-align:center">
+    <h2 style="font-size:28px;text-transform:uppercase">Confirmar Registro</h2>
+    @{
+        if (@Model.DisplayConfirmAccountLink)
+        {
+            <div class="truck-matricula">
+                Haga clic aquí para confirmar su cuenta
+            </div>
+            <a class="btn btn-primary" id="confirm-link" href="@Model.EmailConfirmationUrl">Confirmar</a>
+        }
+        else
+        {
+            <div>
+                Please check your email to confirm your account.
+            </div>
+        }
+    }
+</div>
+
+

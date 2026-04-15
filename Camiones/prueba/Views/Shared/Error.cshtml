@@ -1,0 +1,10 @@
+﻿@model ErrorViewModel
+@{
+    ViewData["Title"] = "Error";
+}
+<div class="error-container text-center mt-5">
+    <h2 class="text-danger">⚠️ Ocurrió un error</h2>
+    <p>@ViewBag.ErrorMensaje</p>
+    <a asp-controller="Productos" asp-action="Index" class="btn btn-primary mt-3">Volver al inicio</a>
+</div>
+

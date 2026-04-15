@@ -1,0 +1,54 @@
+﻿@model prueba.ViewModels.vmCamion
+
+@{
+    ViewData["Title"] = "Lista de Camiones";
+}
+
+<div class="index-container mt-4">
+
+    <form asp-action="Index" method="get" class="d-flex flex-wrap align-items-center mb-4">
+        <input type="text" asp-for="busqModelo" class="form-control me-2 w-25" placeholder="Buscar modelo..." />
+        <input type="text" asp-for="busqMatricula" class="form-control me-2 w-25" placeholder="Buscar matrícula..." />
+        <button type="submit" class="btn btn-primary me-2">Filtrar</button>
+        <a asp-action="Create" class="ms-3">
+            <img src="~/img/agregar.png" alt="Agregar" class="icon-btn">
+        </a>
+    </form>
+
+    <form asp-action="ImportarExcel" enctype="multipart/form-data" class="mb-4">
+        <div class="d-flex">
+            <input type="file" name="arch" id="arch" class="form-control w-25 me-2" required />
+            <button type="submit" class="btn btn-secondary">Importar XLSX</button>
+        </div>
+    </form>
+
+    <div class="index-grid">
+        @if (Model.ListaCamiones != null && Model.ListaCamiones.Count > 0)
+        {
+            @foreach (var item in Model.ListaCamiones)
+            {
+                <div class="index-card">
+                    <div class="options-btn position-relative">
+                            <img src="~/img/opcioness.png" alt="Opciones" class="icon-btn toggle-options" data-id="@item.Id" />
+                            <div class="options-menu d-none" id="options-@item.Id">
+                                <a asp-action="Edit" asp-route-id="@item.Id"><img src="~/img/editar.png" alt="Editar" class="icon-btn"></a>
+                                <a asp-action="Details" asp-route-id="@item.Id"><img src="~/img/details.png" alt="Detalles" class="icon-btn"></a>
+                                <a asp-action="Delete" asp-route-id="@item.Id"><img src="~/img/eliminar.png" alt="Eliminar" class="icon-btn"></a>
+                            </div>
+                        </div>
+                    @if (!string.IsNullOrEmpty(@item.Foto))
+                    {<img src="@item.Foto" class="truck-image" />}
+                    <div class="truck-model">@Html.DisplayFor(modelItem => item.Modelo)</div>
+                    <div class="truck-matricula">@Html.DisplayFor(modelItem => item.Matricula)</div>
+                </div>
+            }
+        }
+        else
+        {
+            <h4 class="text-dark" style="font:28px">No hay camiones registrados...</h4>
+        }
+    </div>
+</div>
+<div class="paginator-container">
+    <partial name="Paginador" for="@Model.paginadorVM" />
+</div>

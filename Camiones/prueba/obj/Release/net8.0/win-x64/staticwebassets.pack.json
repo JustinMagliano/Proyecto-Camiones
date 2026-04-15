@@ -1,0 +1,537 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\obj\\Release\\net8.0\\win-x64\\scopedcss\\projectbundle\\prueba.bundle.scp.css",
+      "PackagePath": "staticwebassets\\prueba.zmz2g2w80m.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\css\\custom.css",
+      "PackagePath": "staticwebassets\\css\\custom.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\fotografias\\camion_13619e60-d99c-4328-901a-a064520a44cb.jpg",
+      "PackagePath": "staticwebassets\\fotografias\\camion_13619e60-d99c-4328-901a-a064520a44cb.jpg"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\fotografias\\camion_1b2ef144-6953-4df4-ae5d-9130f0408dc8.jpg",
+      "PackagePath": "staticwebassets\\fotografias\\camion_1b2ef144-6953-4df4-ae5d-9130f0408dc8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\fotografias\\camion_1d83591c-4d13-43a3-b0dd-cd5f7cfeddd0.jpg",
+      "PackagePath": "staticwebassets\\fotografias\\camion_1d83591c-4d13-43a3-b0dd-cd5f7cfeddd0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\fotografias\\camion_26bdf414-77c9-44e8-91f7-622f1e4ab972.jpg",
+      "PackagePath": "staticwebassets\\fotografias\\camion_26bdf414-77c9-44e8-91f7-622f1e4ab972.jpg"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\fotografias\\camion_68ee220a-00fd-4e3c-92bf-d40bfb3714d5.jpg",
+      "PackagePath": "staticwebassets\\fotografias\\camion_68ee220a-00fd-4e3c-92bf-d40bfb3714d5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\fotografias\\camion_c6905d2b-cf7b-4fa4-9525-0b843b13a928.jpg",
+      "PackagePath": "staticwebassets\\fotografias\\camion_c6905d2b-cf7b-4fa4-9525-0b843b13a928.jpg"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\fotografias\\camion_ccf5c9ed-6d87-4fec-a0ba-159113f61954.jpg",
+      "PackagePath": "staticwebassets\\fotografias\\camion_ccf5c9ed-6d87-4fec-a0ba-159113f61954.jpg"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\img\\agregar.png",
+      "PackagePath": "staticwebassets\\img\\agregar.png"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\img\\details.png",
+      "PackagePath": "staticwebassets\\img\\details.png"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\img\\editar.png",
+      "PackagePath": "staticwebassets\\img\\editar.png"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\img\\eliminar.png",
+      "PackagePath": "staticwebassets\\img\\eliminar.png"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\img\\logo.png",
+      "PackagePath": "staticwebassets\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\img\\mas.png",
+      "PackagePath": "staticwebassets\\img\\mas.png"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\img\\menos.png",
+      "PackagePath": "staticwebassets\\img\\menos.png"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\img\\opcioness.png",
+      "PackagePath": "staticwebassets\\img\\opcioness.png"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\img\\volver.png",
+      "PackagePath": "staticwebassets\\img\\volver.png"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\0b28259dcf654c5286cf81fe1d606b99.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\0b28259dcf654c5286cf81fe1d606b99.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\107b4166f6b445faa714a2b8404be5ee.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\107b4166f6b445faa714a2b8404be5ee.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\110fa41df13148a2a34fbcbdbedb8eae.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\110fa41df13148a2a34fbcbdbedb8eae.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\21fc2b6eb3fc45f886307825161ec9a7.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\21fc2b6eb3fc45f886307825161ec9a7.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\22c583c45c2d41d5b20cae6c1142bf86.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\22c583c45c2d41d5b20cae6c1142bf86.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\27b63806dc504878bf0786c0940ef03a.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\27b63806dc504878bf0786c0940ef03a.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\295747d9-a584-4b7c-9cde-c0058b958fcf.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\295747d9-a584-4b7c-9cde-c0058b958fcf.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\2bb562f87af3489ca736fbabe9529852.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\2bb562f87af3489ca736fbabe9529852.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\306494f0745c47548f103b85c0728432.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\306494f0745c47548f103b85c0728432.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\30f7f6c3c6b44de8908346a99600c345.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\30f7f6c3c6b44de8908346a99600c345.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\37848b0655a44f9eb5338fbee15e10c0.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\37848b0655a44f9eb5338fbee15e10c0.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\3c0a56d798c543288f4a90c7be36761d.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\3c0a56d798c543288f4a90c7be36761d.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\410a3648d48547c4988cf5259ff56147.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\410a3648d48547c4988cf5259ff56147.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\4c635582819a4e81a9beac50ec85ebe6.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\4c635582819a4e81a9beac50ec85ebe6.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\4e9e310dc14e45279022aa9984912e45.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\4e9e310dc14e45279022aa9984912e45.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\4fc9cdb363364f0f8e24182b7f7f75a7.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\4fc9cdb363364f0f8e24182b7f7f75a7.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\53a64759a7594dc59243178800244887.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\53a64759a7594dc59243178800244887.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\566bf9ff-8e02-413a-a9a6-ef373aad1360.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\566bf9ff-8e02-413a-a9a6-ef373aad1360.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\56c1a88894de43efa948794db17f4786.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\56c1a88894de43efa948794db17f4786.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\5b378f377a814cb8ba93d8b581aacd3f.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\5b378f377a814cb8ba93d8b581aacd3f.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\6d6ec94706cb479298a59845393fd434.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\6d6ec94706cb479298a59845393fd434.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\81ee522ab2794e4f9c19e88254229ddd.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\81ee522ab2794e4f9c19e88254229ddd.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\8684ddf153924500909e7624e8474c54.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\8684ddf153924500909e7624e8474c54.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\90f8db9abb9d477c8daa29f7aca6df23.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\90f8db9abb9d477c8daa29f7aca6df23.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\950a9f411c834af5a079ca4901106671.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\950a9f411c834af5a079ca4901106671.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\954dd5df832a4f7d8a9891b784374b3c.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\954dd5df832a4f7d8a9891b784374b3c.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\9648e1ed915344538ef97ab838f56974.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\9648e1ed915344538ef97ab838f56974.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\98a4f630755040b6b37312feb72185f1.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\98a4f630755040b6b37312feb72185f1.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\a04f8ad255384f0a84588744c74d0049.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\a04f8ad255384f0a84588744c74d0049.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\a06165e247a6445ba1dfdbfa8af7bed3.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\a06165e247a6445ba1dfdbfa8af7bed3.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\a330b30f37884770870da086ee24cbb8.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\a330b30f37884770870da086ee24cbb8.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\a6b12ec2-b8aa-4e5a-9d3f-a1813b70eb76.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\a6b12ec2-b8aa-4e5a-9d3f-a1813b70eb76.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\a9c56f4e465a4af09bb4cf403f54a4de.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\a9c56f4e465a4af09bb4cf403f54a4de.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\ab7e1fc906ac46c58a62e53bd231ea67.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\ab7e1fc906ac46c58a62e53bd231ea67.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\ade94616-5482-4cae-a4b0-8f9aebd3fb35.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\ade94616-5482-4cae-a4b0-8f9aebd3fb35.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\ae7ffd0746624dc2a6cb36597e5463c6.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\ae7ffd0746624dc2a6cb36597e5463c6.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\af6546ed74b6446b964475fe6d2bd405.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\af6546ed74b6446b964475fe6d2bd405.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\afafc4c5b2554d95ad058870a9281c8b.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\afafc4c5b2554d95ad058870a9281c8b.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\b2a49a9f-80a6-4514-9c3e-812536d80ffc.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\b2a49a9f-80a6-4514-9c3e-812536d80ffc.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\b2fe2708286f4f40b8b9c344c1228469.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\b2fe2708286f4f40b8b9c344c1228469.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\b9ff7a5a446f49f993284b41bfc0012b.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\b9ff7a5a446f49f993284b41bfc0012b.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\c1750f7428a443abb36ebf2806052004.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\c1750f7428a443abb36ebf2806052004.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\c4a6a684414646238d14da9e79df4ebf.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\c4a6a684414646238d14da9e79df4ebf.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\d0fe46c401ad4e77b99c2b0e487c28a9.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\d0fe46c401ad4e77b99c2b0e487c28a9.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\de631ef6451a48929e608c32eed086ee.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\de631ef6451a48929e608c32eed086ee.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\e3ae92ebcaf34079989f2d97e6715b21.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\e3ae92ebcaf34079989f2d97e6715b21.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\e832777669104d4281bd88398b9fa2be.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\e832777669104d4281bd88398b9fa2be.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\f2c6eb48216c46a8943deec7769e8da2.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\f2c6eb48216c46a8943deec7769e8da2.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\f83f3fcdd35944e5b5c0bf60ad0a91a2.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\f83f3fcdd35944e5b5c0bf60ad0a91a2.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\importaciones\\f90328820b8f459f83b9d925ca946b7d.xlsx",
+      "PackagePath": "staticwebassets\\importaciones\\f90328820b8f459f83b9d925ca946b7d.xlsx"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\matma\\OneDrive\\Escritorio\\(prueba)\\prueba\\prueba\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\win-x64\\staticwebassets\\msbuild.build.prueba.props",
+      "PackagePath": "build\\prueba.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\win-x64\\staticwebassets\\msbuild.buildMultiTargeting.prueba.props",
+      "PackagePath": "buildMultiTargeting\\prueba.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\win-x64\\staticwebassets\\msbuild.buildTransitive.prueba.props",
+      "PackagePath": "buildTransitive\\prueba.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\win-x64\\staticwebassets\\msbuild.prueba.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\win-x64\\staticwebassets\\msbuild.prueba.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

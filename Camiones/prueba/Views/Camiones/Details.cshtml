@@ -1,0 +1,22 @@
+﻿@model prueba.Models.Camion
+
+@{
+    ViewData["Title"] = "Detalles del Camión";
+}
+
+<div class="form-container">
+    <h2 class="text-center text-dark">Detalles del Camión</h2>
+    <hr />
+    <div style="text-align:center">
+        @if (!string.IsNullOrEmpty(Model.Foto))
+        {
+            <img src="@Model.Foto" class="truck-image" />
+        }
+        <div class="truck-model">Modelo: @Html.DisplayFor(model => model.Modelo)</div>
+        <div class="truck-matricula">Matrícula: @Html.DisplayFor(model => model.Matricula)</div>
+        <div class="truck-matricula">ID: @Html.DisplayFor(model => model.Id)</div>
+    </div>
+    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+</div>
+
+

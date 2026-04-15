@@ -1,0 +1,21 @@
+﻿@model prueba.Models.Producto
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+
+
+<div class="form-container">
+    <h2 class="text-center text-dark">Detalles del Producto</h2>
+    <hr />
+    <div style="text-align:center">
+        <div class="product-name">ID: @Html.DisplayFor(model => model.Id)</div>
+        <div class = "product-name">NOMBRE: @Html.DisplayFor(model => model.Nombre)</div>
+            @if (!string.IsNullOrEmpty(Model.Foto))
+            {
+            <img src="@Model.Foto" class="details-image-product" />
+            }
+    </div>
+    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+</div>

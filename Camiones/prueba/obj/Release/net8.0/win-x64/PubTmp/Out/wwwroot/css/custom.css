@@ -1,0 +1,360 @@
+﻿/*Layauot*/
+html, body {
+    height: 100%;
+    background-color: #ffeb3b; 
+    font-family: 'Poppins', sans-serif;
+    color: #212529; 
+}
+
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content{
+    flex:1;
+}
+
+.footer {
+    padding: 20px 0;
+    background: #003366;
+    color: #ffcc00;
+    text-align: center;
+}
+
+/*Navegador*/
+.navbar {
+    background-color: #003366 !important;
+    padding:10px;
+    margin-trim:20px
+}
+
+.nav-link {
+    transition: color 0.3s ease;
+}
+.nav-link:hover {
+        color: #ffffff !important;
+    }
+
+/*Index*/
+.index-container{
+    margin:30px;
+}
+.index-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(325px, 1fr));
+    gap: 15px;
+    text-align: center;
+}
+
+.index-card {
+    background-color: #FFF44F !important;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.product-image {
+    width: 220px;
+    height: 220px;
+    border-radius: 10%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.product-name {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.product-stock {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.truck-image {
+    width: 275px;
+    height: 200px;
+    border-radius: 10%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.truck-model {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.truck-matricula {
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+.product-image-edit {
+    width: 150px;
+    height: 150px;
+    border-radius: 10%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+.truck-image-edit {
+    width: 225px;
+    height: 150px;
+    border-radius: 10%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.product-container-edit-stock {
+    background-color: #002244;
+    color: khaki;
+    width: 25%;
+    padding: 10px;
+    margin: 8px auto;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+    position: relative;
+    top: -380px;
+    left: 500px;
+}
+/*Botones*/
+.icon-btn {
+    width: 30px;
+    transition: transform 0.2s;
+}
+.icon-btn:hover {
+        transform: scale(1.1);
+    }
+
+.btn-primary {
+    background-color: #003366;
+    border: none;
+}
+.btn-primary:hover {
+        background-color: #002244;
+    }
+
+.btn-danger {
+    background-color: #d32f2f !important;
+}
+.btn-danger:hover {
+        background-color: #b71c1c !important;
+    }
+
+.btn-secondary {
+    background-color: #fbc02d !important;
+    color: black;
+    border: none;
+}
+.btn-secondary:hover {
+        background-color: #f9a825 !important;
+    }
+
+/*Paginador*/
+.paginador-container {
+    margin: 30px;
+    padding: 15px 0;
+    text-align: center;
+}
+
+
+/*Menu de opciones*/
+.options-btn {
+    position: relative;
+    display: inline-block;
+    float:right;
+}
+
+.options-menu {
+    position: absolute;
+    top: 40px;
+    right: 0;
+    background-color: #fff7d6;
+    border-radius: 8px;
+    padding: 10px;
+    z-index: 1000;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.options-menu a img {
+    width: 28px;
+    margin: 4px;
+    transition: transform 0.2s ease;
+}
+
+.options-menu a img:hover {
+    transform: scale(1.1);
+}
+
+.d-none {
+    display: none !important;
+}
+
+/*Formularios*/
+.form-container {
+    background-color:khaki;
+    width:55%;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.truck-container-edit {
+    background-color: #002244;
+    color: khaki;
+    width: 25%;
+    padding: 10px;
+    margin: 8px auto;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+    position: relative;
+    top: -500px;
+    left: 500px;
+}
+.product-container-edit {
+    background-color: #002244;
+    color: khaki;
+    width: 25%;
+    padding: 10px;
+    margin: 8px auto;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+    position: relative;
+    top: -440px;
+    left: 500px;
+}
+
+.details-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr)
+}
+.details-text div{
+    margin:5px;
+}
+.details-image-product {
+    width: 150px;
+    height: 150px;
+    border-radius: 10%;
+    object-fit: cover;
+}
+
+form input {
+    border-radius: 5px;
+    padding: 8px;
+}
+/*Tabla*/
+.custom-table {
+    border: 1px solid #000010;
+}
+.custom-table th {
+        background-color: #000080;
+        color: #ffdd00;
+        font-weight: bold;
+        text-align: center;
+    }
+
+.custom-table td {
+    vertical-align: middle;
+    text-align:center;
+}
+
+/*Boton EliminarTodo*/
+.modal-confirm {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content-confirm {
+    background-color: khaki;
+    margin: 10% auto;
+    padding: 20px;
+    width: 50%;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.modal-content-confirm .close {
+    color: #000;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/*Login and register*/
+.auth-container {
+    background-color: #002244;
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    color:khaki;
+}
+
+.auth-container .form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.auth-container label {
+    font-weight: 600;
+    margin-trim: 3px;
+}
+
+.auth-container .form-control {
+    border-radius: 6px;
+    padding: 10px;
+}
+
+.auth-links {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.auth-links button{
+    margin:12px;
+}
+
+#btn-Register a{
+    text-decoration:none;
+    color:inherit;
+}
+
+/*Error*/
+.error-container {
+    padding: 40px 20px;
+    background-color: khaki;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+/*Log out*/
+.logout-container {
+    background-color:khaki;
+    padding: 40px 20px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: auto;
+    margin-top:20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+

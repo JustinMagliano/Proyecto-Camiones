@@ -1,0 +1,94 @@
+﻿@model prueba.ViewModels.vmStocks
+
+@{
+    ViewData["Title"] = "Stock";
+}
+
+<div class="index-container mt-4">
+    <form asp-action="Index" method="get" class="d-flex align-items-center mb-3">
+        <input type="text" asp-for="busqNombre" class="form-control me-2 w-25" placeholder="Buscar producto..." />
+        <input type="submit" value="Filtrar" class="btn btn-primary me-2"/>
+        <a asp-action="Ingreso" class="me-2">
+            <img src="~/img/mas.png" alt="Ingreso" class="icon-btn" />
+        </a>
+        <a asp-action="Egreso">
+            <img src="~/img/menos.png" alt="Egreso" class="icon-btn" />
+        </a>
+    </form>
+
+    <form asp-action="ImportarExcelStocks" enctype="multipart/form-data" class="mb-3">
+        <div class="d-flex">
+            <input type="file" name="arch" id="arch" class="form-control w-25 me-2" required />
+            <button type="submit" class="btn btn-secondary">Importar XLSX</button>
+        </div>
+    </form>
+
+    <form id="deleteForm" asp-action="Delete_CheckBox" method="post">
+        <button type="button" onclick="Abrir()" class="btn btn-danger mb-3 float-end">
+            <img src="~/img/eliminar.png" alt="Eliminar seleccionados" class="icon-btn" />
+        </button>
+
+        <table class="table table-striped custom-table">
+            <thead>
+                <tr>
+                    <th>@Html.DisplayNameFor(model => model.ListaStock.FirstOrDefault().Cantidad).ToUpper()</th>
+                    <th>@Html.DisplayNameFor(model => model.ListaStock.FirstOrDefault().Fecha).ToUpper()</th>
+                    <th>@Html.DisplayNameFor(model => model.ListaStock.FirstOrDefault().Descripcion).ToUpper()</th>
+                    <th>PRODUCTO</th>
+                    <th>SELECCIONAR TODO
+                        <input type="checkbox" id="selectAll" class="form-check-input ms-2" />
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model.ListaStock != null && Model.ListaStock.Count > 0)
+                {
+                    @foreach (var item in Model.ListaStock.OrderByDescending(i => i.Fecha))
+                    {
+                        <tr>
+                            <td>
+                                @if (item.Cantidad > 0)
+                                {
+                                    <strong class="text-success" style="color:green;font-size:18px">+@item.Cantidad</strong>
+                                }
+                                else
+                                {
+                                    <strong class="text-danger" style="color:red;font-size:18px">@item.Cantidad</strong>
+                                }
+                            </td>
+                            <td>@Html.DisplayFor(modelItem => item.Fecha)</td>
+                            <td>@Html.DisplayFor(modelItem => item.Descripcion)</td>
+                            <td>@Html.DisplayFor(modelItem => item.producto.Nombre)</td>
+                            <td>
+                                <a asp-action="Edit" asp-route-id="@item.Id"><img src="~/img/editar.png" alt="Editar" class="icon-btn" /></a>
+                                <a asp-action="Details" asp-route-id="@item.Id"><img src="~/img/details.png" alt="Detalles" class="icon-btn" /></a>
+                                <input type="checkbox" name="selectedIds" value="@item.Id" class="form-check-input ms-2"/>
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr class="text-center">
+                        <td colspan="5">
+                            <h4 style="font:28px">No existen registros...</h4>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </form>
+
+    <div id="myModal" class="modal-confirm">
+        <div class="modal-content-confirm">
+            <span onclick="Cerrar()" class="close">&times;</span>
+            <h3>¿Estás seguro de eliminar estos registros?</h3>
+            <button type="button" onclick="EliminarSeleccionados()" class="btn btn-danger me-2">Eliminar</button>
+            <a asp-action="Index" class="btn btn-secondary">Volver</a>
+        </div>
+    </div>
+
+    <div class="paginador-container">
+        <partial name="Paginador" for="@Model.paginadorVM" />
+    </div>
+</div>

@@ -1,0 +1,39 @@
+﻿@model prueba.Models.Stock
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+
+<div class="form-container">
+    <h2 class="text-center text-dark">Detalle del Registro</h2>
+    <hr/>
+    <div class="details-container">
+        <div class="details-text">
+            <div>
+                CANTIDAD: @Html.DisplayFor(model => model.Cantidad)
+            </div>
+            <div>
+                FECHA: @Html.DisplayFor(model => model.Fecha)
+            </div>
+            <div>
+                DESCRIPCIÓN: @Html.DisplayFor(model => model.Descripcion)
+            </div>
+            <div>
+                PRODUCTO: @Html.DisplayFor(model => model.producto.Nombre)
+            </div>
+        </div>
+        <div>
+            @if (!string.IsNullOrEmpty(Model.producto.Foto))
+            {
+                <img src="@Model.producto.Foto" class="details-image-product" />
+            }
+        </div>
+    </div>
+    
+    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+</div>
+<div>
+    
+</div>
+
