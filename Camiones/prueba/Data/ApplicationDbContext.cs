@@ -1,7 +1,6 @@
 ﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using prueba.Models;
-using Microsoft.Identity.Client;
 
 namespace prueba.Data
 {

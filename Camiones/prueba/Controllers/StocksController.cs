@@ -1,4 +1,4 @@
-﻿    using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
@@ -33,7 +33,7 @@ namespace prueba.Controllers
                 paginaActual = pagina,
                 cantRegistrosPagina = 10,
             };
-            var appDbContext = _context.Stocks.Include(e => e.producto).Select(e => e);
+            var appDbContext = _context.Stocks.Include(e => e.producto).AsQueryable();
             if (!string.IsNullOrEmpty(busqNombre))
             {
                 appDbContext = appDbContext.Where(e => e.producto.Nombre.Contains(busqNombre));
@@ -53,7 +53,7 @@ namespace prueba.Controllers
         //importar excel
         public async Task<IActionResult> ImportarExcelStocks()
         {
-            ViewBag.Error = "Error el archivo excel enviado no es correcto.";
+            ViewBag.ErrorMensaje = "Error el archivo excel enviado no es correcto.";
 
             var archivos = HttpContext.Request.Form.Files;
             if (archivos != null && archivos.Count > 0)
@@ -102,7 +102,7 @@ namespace prueba.Controllers
                             }
                             else
                             {
-                                ViewBag["Error"] = "Existen registros en el archivo repetidos.";
+                                ViewBag.ErrorMensaje = "Existen registros en el archivo repetidos.";
                             }
                         }
                     }
@@ -130,16 +130,14 @@ namespace prueba.Controllers
             return View(stock);
         }
 
-        // GET: Stocks/Create
+        // GET: Stocks/Egreso
         public IActionResult Egreso()
         {
             ViewData["ProductoId"] = new SelectList(_context.Productos, "Id", "Nombre");
             return View();
         }
 
-        // POST: Stocks/Create
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
+        // POST: Stocks/Egreso
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Egreso([Bind("Id,ProductoId,Cantidad,Fecha,Descripcion")] Stock stock)
@@ -153,16 +151,14 @@ namespace prueba.Controllers
             ViewData["ProductoId"] = new SelectList(_context.Productos, "Id", "Nombre", stock.ProductoId);
             return View(stock);
         }
-        // GET: Stocks/Create
+        // GET: Stocks/Ingreso
         public IActionResult Ingreso()
         {
             ViewData["ProductoId"] = new SelectList(_context.Productos, "Id", "Nombre");
             return View();
         }
 
-        // POST: Stocks/Create
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
+        // POST: Stocks/Ingreso
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Ingreso([Bind("Id,ProductoId,Cantidad,Fecha,Descripcion")] Stock stock)
@@ -185,7 +181,9 @@ namespace prueba.Controllers
                 return NotFound();
             }
 
-            var stock = await _context.Stocks.FindAsync(id);
+            var stock = await _context.Stocks
+                .Include(s => s.producto)
+                .FirstOrDefaultAsync(m => m.Id == id);
             if (stock == null)
             {
                 return NotFound();
@@ -195,8 +193,6 @@ namespace prueba.Controllers
         }
 
         // POST: Stocks/Edit/5
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(int id, [Bind("Id,ProductoId,Cantidad,Fecha,Descripcion")] Stock stock)
@@ -243,7 +239,6 @@ namespace prueba.Controllers
             {
                 _context.Stocks.RemoveRange(registrosEliminar);
                 _context.SaveChanges();
-                TempData["Success"] = "Registros eliminados correctamente.";
             }
 
             return RedirectToAction("Index");

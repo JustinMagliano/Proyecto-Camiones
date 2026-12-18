@@ -23,12 +23,4 @@
     <Folder Include="wwwroot\fotografias\" />
   </ItemGroup>
 
-  <ItemGroup>
-    <EditorConfigFiles Remove="C:\Users\matma\OneDrive\Escritorio\%28prueba%29\prueba\prueba\.editorconfig" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <None Include="C:\Users\matma\OneDrive\Escritorio\(prueba)\prueba\prueba\.editorconfig" />
-  </ItemGroup>
-
 </Project>

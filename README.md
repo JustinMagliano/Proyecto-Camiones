@@ -14,6 +14,7 @@ Camiones/
 │   ├── Areas/Identity/Pages/       # Vistas y lógica de autenticación (Login, Registro, Perfil)
 │   ├── Controllers/                # Controladores que gestionan las peticiones HTTP
 │   │   ├── CamionesController.cs
+│   │   ├── HomeController.cs
 │   │   ├── ProductosController.cs
 │   │   ├── StockCamionesController.cs
 │   │   └── StocksController.cs

@@ -15,12 +15,12 @@
         }
         <div class="truck-model"> @Html.DisplayFor(model => model.Modelo)</div>
         <div class="truck-matricula"> @Html.DisplayFor(model => model.Matricula)</div>
-    </div> 
-        
-        <form asp-action="Delete" style="margin:4px">
-            <input type="hidden" asp-for="Id" />
-            <input type="submit" value="Eliminar" class="btn btn-danger" />
-            <a asp-action="Index" class="btn btn-secondary">Volver</a>
+    </div>
+
+    <form asp-action="Delete" style="margin:4px">
+        <input type="hidden" asp-for="Id" />
+        <input type="submit" value="Eliminar" class="btn btn-danger" />
+        <a asp-action="Index" class="btn btn-secondary">Volver</a>
         </form>
 </div>
 

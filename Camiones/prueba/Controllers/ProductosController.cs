@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
 using prueba.Data;
@@ -34,7 +33,7 @@ namespace prueba.Controllers
                 paginaActual = pagina,
                 cantRegistrosPagina = 6,
             };
-            var appDbContext = _context.Productos.Include(e => e.movimientos).Select(e => e);
+            var appDbContext = _context.Productos.Include(e => e.movimientos).AsQueryable();
             if (!string.IsNullOrEmpty(busqNombre))
             {
                 appDbContext = appDbContext.Where(e => e.Nombre.Contains(busqNombre));
@@ -50,7 +49,7 @@ namespace prueba.Controllers
             };
             return View(modelo);
         }
-        [Authorize(Roles = "ADMIN")]/*(Roles = "Admin")*/
+        [Authorize(Roles = "ADMIN")]
         public async Task<IActionResult> ImportarExcel()
         {
             var archivos = HttpContext.Request.Form.Files;
@@ -72,8 +71,6 @@ namespace prueba.Controllers
                         {
                             await archivoFoto.CopyToAsync(stream);
                         }
-                        ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
-
                         List<Producto> ListaProducto = new List<Producto>();
 
                         using (var package = new ExcelPackage(new FileInfo(rutaCompleta)))
@@ -157,18 +154,15 @@ namespace prueba.Controllers
         }
 
         // GET: Productos/Create
-        [Authorize(Roles = "ADMIN")]/*(Roles = "Admin")*/
+        [Authorize(Roles = "ADMIN")]
         public IActionResult Create()
         {
             return View();
         }
 
         // POST: Productos/Create
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        
         public async Task<IActionResult> Create([Bind("Id,Nombre,Foto")] Producto producto)
         {
             if (ModelState.IsValid)
@@ -201,7 +195,7 @@ namespace prueba.Controllers
         }
 
         // GET: Productos/Edit/5
-        [Authorize(Roles = "ADMIN")]/*(Roles = "Admin")*/
+        [Authorize(Roles = "ADMIN")]
         public async Task<IActionResult> Edit(int? id)
         {
             if (id == null)
@@ -218,8 +212,6 @@ namespace prueba.Controllers
         }
 
         // POST: Productos/Edit/5
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(int id, [Bind("Id,Nombre,Foto")] Producto producto)
@@ -279,7 +271,7 @@ namespace prueba.Controllers
         }
 
         // GET: Productos/Delete/5
-        [Authorize(Roles = "ADMIN")]/*(Roles = "Admin")*/
+        [Authorize(Roles = "ADMIN")]
         public async Task<IActionResult> Delete(int? id)
         {
             if (id == null)
@@ -316,7 +308,7 @@ namespace prueba.Controllers
         {
             return _context.Productos.Any(e => e.Id == id);
         }
-        [Authorize(Roles = "ADMIN")]/*(Roles = "Admin")*/
+        [Authorize(Roles = "ADMIN")]
         public async Task<IActionResult> Stock_Ingreso(int id)
         {
             var Stock = new Stock();
@@ -338,13 +330,9 @@ namespace prueba.Controllers
                 await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));
             }
-            else
-            {
-
-            }
             return View(stock);
         }
-        [Authorize(Roles = "ADMIN")]/*(Roles = "Admin")*/
+        [Authorize(Roles = "ADMIN")]
         public async Task<IActionResult> Stock_Egreso(int id)
         {
             var Stock = new Stock();
@@ -368,6 +356,5 @@ namespace prueba.Controllers
             }
             return View(stock);
         }
-    
     }
 }

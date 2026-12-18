@@ -4,7 +4,6 @@ using System.Linq;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 using prueba.Data;
 using prueba.Models;
@@ -35,7 +34,7 @@ namespace prueba.Controllers
                 paginaActual = pagina,
                 cantRegistrosPagina = 6,
             };
-            var appDbContext = _context.Camions.Include(e => e.traslados).Select(e => e);
+            var appDbContext = _context.Camions.AsQueryable();
             if (!string.IsNullOrEmpty(busqModelo))
             {
                 appDbContext = appDbContext.Where(e => e.Modelo.Contains(busqModelo));
@@ -79,8 +78,6 @@ namespace prueba.Controllers
                         {
                             await archivoExcel.CopyToAsync(stream);
                         }
-
-                        ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
 
                         var listaCamiones = new List<Camion>();
 
@@ -169,15 +166,13 @@ namespace prueba.Controllers
         }
 
         // GET: Camiones/Create
-        [Authorize(Roles = "ADMIN")]/*(Roles = "Admin")*/
+        [Authorize(Roles = "ADMIN")]
         public IActionResult Create()
         {
             return View();
         }
 
         // POST: Camiones/Create
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create([Bind("Id,Matricula,Modelo,Foto")] Camion camion)
@@ -212,7 +207,7 @@ namespace prueba.Controllers
         }
 
         // GET: Camiones/Edit/5
-        [Authorize(Roles = "ADMIN")]/**/
+        [Authorize(Roles = "ADMIN")]
         public async Task<IActionResult> Edit(int? id)
         {
             if (id == null)
@@ -229,8 +224,6 @@ namespace prueba.Controllers
         }
 
         // POST: Camiones/Edit/5
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(int id, [Bind("Id,Matricula,Modelo,Foto")] Camion camion)
@@ -290,7 +283,7 @@ namespace prueba.Controllers
         }
 
         // GET: Camiones/Delete/5
-        [Authorize(Roles = "ADMIN")]/**/
+        [Authorize(Roles = "ADMIN")]
         public async Task<IActionResult> Delete(int? id)
         {
             if (id == null)

@@ -2,7 +2,6 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using prueba.Data;
 using OfficeOpenXml;
-using NuGet.Packaging;
 
 var builder = WebApplication.CreateBuilder(args);
 

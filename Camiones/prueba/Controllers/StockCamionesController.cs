@@ -33,7 +33,7 @@ namespace prueba.Controllers
                 paginaActual = pagina,
                 cantRegistrosPagina = 10,
             };
-            var appDbContext = _context.StockCamions.Include(e => e.camion).Select(e => e);
+            var appDbContext = _context.StockCamions.Include(e => e.camion).AsQueryable();
             if (!string.IsNullOrEmpty(busqNombre))
             {
                 appDbContext = appDbContext.Where(e => e.camion.Modelo.Contains(busqNombre));
@@ -59,7 +59,7 @@ namespace prueba.Controllers
 
         public async Task<IActionResult> ImportarExcelStockCamions()
         {
-            ViewBag.Error = "Error el archivo excel enviado no es correcto.";
+            ViewBag.ErrorMensaje = "Error el archivo excel enviado no es correcto.";
 
             var archivos = HttpContext.Request.Form.Files;
             if (archivos != null && archivos.Count > 0)
@@ -109,7 +109,7 @@ namespace prueba.Controllers
                             }
                             else
                             {
-                                ViewData["Error"] = "Existen registros en el archivo repetidos.";
+                                ViewBag.ErrorMensaje = "Existen registros en el archivo repetidos.";
                             }
                         }
                     }
@@ -145,8 +145,6 @@ namespace prueba.Controllers
         }
 
         // POST: StockCamiones/Create
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create([Bind("Id,CamionId,Fecha,Conductor,Destino,Descripcion")] StockCamion stockCamion)
@@ -169,7 +167,9 @@ namespace prueba.Controllers
                 return NotFound();
             }
 
-            var stockCamion = await _context.StockCamions.FindAsync(id);
+            var stockCamion = await _context.StockCamions
+                .Include(s => s.camion)
+                .FirstOrDefaultAsync(m => m.Id == id);
             if (stockCamion == null)
             {
                 return NotFound();
@@ -180,9 +180,7 @@ namespace prueba.Controllers
         }
             
         // POST: StockCamiones/Edit/5
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
-         [HttpPost]
+        [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(int id, [Bind("Id,CamionId,Fecha,Conductor,Destino,Descripcion")] StockCamion stockCamion)
         {
@@ -222,11 +220,11 @@ namespace prueba.Controllers
         [Authorize(Roles = "ADMIN")]
         public IActionResult Delete_CheckBox(List<int> selectedIds)
         {
-            var registrosEliminar = _context.Stocks.Where(s => selectedIds.Contains(s.Id)).ToList();
+            var registrosEliminar = _context.StockCamions.Where(s => selectedIds.Contains(s.Id)).ToList();
 
             if (registrosEliminar.Count > 0)
             {
-                _context.Stocks.RemoveRange(registrosEliminar);
+                _context.StockCamions.RemoveRange(registrosEliminar);
                 _context.SaveChanges();
             }
 
